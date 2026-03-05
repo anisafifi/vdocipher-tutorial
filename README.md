@@ -1,6 +1,6 @@
 # VdoCipher Next.js Demo 🎥
 
-This repository is a minimal **Next.js 14** application demonstrating how to integrate the [VdoCipher](https://www.vdocipher.com) secure video player. It displays a protected video using a server-side OTP (one time password) request.
+This repository is a minimal **Next.js** application demonstrating how to integrate the [VdoCipher](https://www.vdocipher.com) secure video player. It displays a protected video using a server-side OTP (one time password) request.
 
 ---
 
